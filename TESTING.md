@@ -31,17 +31,8 @@ Verify installation:
 
 Tests use the MySQL Test Runner (MTR). Run from the server's `mysql-test/` directory:
 
-**Linux:**
-
 ```bash
 cd $HOME/build/villagesql/mysql-test
-perl mysql-test-run.pl --suite=/path/to/vsql_fuzzystrmatch/mysql-test
-```
-
-**macOS:**
-
-```bash
-cd ~/build/villagesql/mysql-test
 perl mysql-test-run.pl --suite=/path/to/vsql_fuzzystrmatch/mysql-test
 ```
 

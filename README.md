@@ -3,7 +3,7 @@
 Port of PostgreSQL's [fuzzystrmatch](https://www.postgresql.org/docs/current/fuzzystrmatch.html) extension for VillageSQL. Provides Soundex, Levenshtein edit distance, Metaphone, and Double Metaphone functions for phonetic string comparison.
 
 **Docs:** [VillageSQL documentation](https://villagesql.com/docs) ·
-[Fuzzy string matching](https://villagesql.com/docs/guides/fuzzy-string-matching) ·
+[Fuzzy string matching](https://villagesql.com/docs/en/guides/fuzzy-string-matching) ·
 [Install VillageSQL Server](https://villagesql.com/install)
 
 ## Functions
@@ -140,20 +140,11 @@ INSTALL EXTENSION vsql_fuzzystrmatch;
 
 ### Build from Source
 
-Set `VillageSQL_BUILD_DIR` to your VillageSQL build directory and run:
-
-**Linux:**
-
-```bash
-export VillageSQL_BUILD_DIR=$HOME/build/villagesql
-./build.sh
-cd build && make install
-```
-
-**macOS:**
+Set `VillageSQL_BUILD_DIR` to your VillageSQL build directory and run these
+steps, which are the same on Linux and macOS:
 
 ```bash
-export VillageSQL_BUILD_DIR=~/build/villagesql
+export VillageSQL_BUILD_DIR="$HOME/build/villagesql"
 ./build.sh
 cd build && make install
 ```
@@ -181,10 +172,10 @@ See [TESTING.md](TESTING.md) for the full test suite instructions.
 UNINSTALL EXTENSION vsql_fuzzystrmatch;
 ```
 
-Then remove the expanded cache (replace `/path/to/veb_dir` with your actual `veb_dir` value):
+Then remove the expanded cache (replace `/path/to/datadir` with the value that `SELECT @@datadir` returns):
 
 ```bash
-rm -rf /path/to/veb_dir/_expanded/vsql_fuzzystrmatch
+rm -rf /path/to/datadir/.veb_expansion_cache/vsql_fuzzystrmatch
 ```
 
 ## Known Limitations
