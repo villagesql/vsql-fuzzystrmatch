@@ -1,0 +1,11 @@
+{
+  "name": "vsql_fuzzystrmatch",
+  "label": "vsql_fuzzystrmatch",
+  "version": "0.0.4",
+  "description": "Fuzzy string matching functions: Soundex, Levenshtein, Metaphone, Double Metaphone",
+  "maturity": "stable",
+  "license": "GPL-2.0",
+  "author": "VillageSQL Contributors",
+  "build_model": "cmake",
+  "abi_status": "stable"
+}
